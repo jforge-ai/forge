@@ -1,0 +1,11 @@
+# macOS specific
+.DS_Store
+
+# Eclipse specific
+.classpath
+.project
+.settings/
+target/
+*.iml
+*.ipr
+*.iws
